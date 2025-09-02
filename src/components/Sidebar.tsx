@@ -1,16 +1,12 @@
-import React, { useContext } from 'react'
-import type { User } from '../typs'
-import { userContext } from '../App'
-
-
-
-
+import { useContext } from 'react'
+import { UserContext } from '../App'
 
 
 
 export default function Sidebar( ) {
-    const user = useContext(userContext)
+    const {email} = useContext(UserContext)
   return (
-    <div>{user.email}</div>
+    <div><strong>my email is: </strong>
+    {email}</div>
   )
 }

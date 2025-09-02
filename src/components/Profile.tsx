@@ -1,18 +1,15 @@
-import React, { useContext } from 'react'
-import type { User } from '../typs'
-import { userContext } from '../App'
-
-
-
-
-
+import  { useContext } from 'react'
+import { UserContext } from '../App'
 
 
 
 
 export default function Profile( ) {
-     const user = useContext(userContext)
+     const {role} = useContext(UserContext)
   return (
-    <div>{user.role}</div>
+    <>
+    <div>
+      <strong>my role is: </strong>{role}</div>
+    </>
   )
 }

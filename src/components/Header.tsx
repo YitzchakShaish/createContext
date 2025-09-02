@@ -1,14 +1,13 @@
-import React, { useContext } from 'react'
-import type { User } from '../typs'
-import { userContext, themeContext } from '../App'
+import  { useContext } from 'react'
+import { UserContext, ThemeContext } from '../App'
 
 
 
 
 
 export default function Header( ) {
-   const user = useContext(userContext)
-  const { theme, toggleTheme } = useContext(themeContext);
+   const user = useContext(UserContext)
+  const { theme, toggleTheme } = useContext(ThemeContext);
   return (
     <>
     <div>Helo {user.name}</div>
